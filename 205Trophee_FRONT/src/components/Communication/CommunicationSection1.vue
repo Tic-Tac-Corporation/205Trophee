@@ -2,7 +2,7 @@
 </script>
 
 <template>
-	<div class="text-padding">
+	<div class="section-default-container text-padding">
 		<div class="communication-container">
 			<div>
 				<h4 class="text-orange">Notre approche</h4>

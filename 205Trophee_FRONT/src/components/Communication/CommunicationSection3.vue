@@ -9,66 +9,71 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 </script>
 
 <template>
-	<div class="section3-main-container text-padding">
-		<div class="title-container">
-			<h4 class="center text-orange">Le flux vidéo</h4>
-			<h2>De la caméra jusqu'au direct</h2>
-			<p>
-				Le flux vidéo suit une chaîne complète, depuis les deux caméras installées dans la voiture jusqu'à sa
-				diffusion sur twitch. Si la liaison satellite est perdue, l'enregistrement local continue afin de ne pas
-				perdre les images de l'aventure.
-			</p>
-		</div>
-		<br>
-		<div class="section3-container">
-			<div class="item">
-				<div class="flex">
-					<div>
-						<IconCamera fill="var(--color-text)" />
-						<p>Vue Extérieur</p>
+	<div class="section-default-container section3-main-container text-padding">
+		<div>
+
+			<div class="title-container">
+				<h4 class="center text-orange">Le flux vidéo</h4>
+				<h2>De la caméra jusqu'au direct</h2>
+				<p>
+					Le flux vidéo suit une chaîne complète, depuis les deux caméras installées dans la voiture jusqu'à
+					sa
+					diffusion sur twitch. Si la liaison satellite est perdue, l'enregistrement local continue afin de ne
+					pas
+					perdre les images de l'aventure.
+				</p>
+			</div>
+			<br>
+			<div class="section3-container">
+				<div class="item">
+					<div class="flex">
+						<div>
+							<IconCamera fill="var(--color-text)" />
+							<p>Vue Extérieur</p>
+						</div>
+
+						<div>
+							<IconCamera fill="var(--color-text)" />
+							<p>Vue Intérieur</p>
+						</div>
+					</div>
+					<h4>Deux caméras embarquées</h4>
+				</div>
+
+				<div class="flex-column">
+					<div class="item">
+						<IconServer fill="var(--color-text)" />
+						<h4>Deux ZimaBoard</h4>
+						<p>Centralisation des flux</p>
 					</div>
 
-					<div>
-						<IconCamera fill="var(--color-text)" />
-						<p>Vue Intérieur</p>
+					<div class="item">
+						<IconDatabase fill="var(--color-text)" />
+						<h4>Disque local de 2 To</h4>
+						<p>
+							Enregistrement continu<br>
+							même sans connection satellite
+						</p>
 					</div>
 				</div>
-				<h4>Deux caméras embarquées</h4>
-			</div>
 
-			<div class="flex-column">
 				<div class="item">
-					<IconServer fill="var(--color-text)" />
-					<h4>Deux ZimaBoard</h4>
-					<p>Centralisation des flux</p>
+					<IconSatellite fill="var(--color-text)" />
+					<h4>Starlink</h4>
+					<p>Transmission satellite</p>
 				</div>
 
 				<div class="item">
-					<IconDatabase fill="var(--color-text)" />
-					<h4>Disque local de 2 To</h4>
-					<p>
-						Enregistrement continu<br>
-						même sans connection satellite
-					</p>
+					<IconServerFull fill="var(--color-text)" />
+					<h4>Serveur local en France</h4>
+					<p>Reception et préparation du flux</p>
 				</div>
-			</div>
 
-			<div class="item">
-				<IconSatellite fill="var(--color-text)" />
-				<h4>Starlink</h4>
-				<p>Transmission satellite</p>
-			</div>
-
-			<div class="item">
-				<IconServerFull fill="var(--color-text)" />
-				<h4>Serveur local en France</h4>
-				<p>Reception et préparation du flux</p>
-			</div>
-
-			<div class="item">
-				<IconTwitch />
-				<h4>Twitch</h4>
-				<p>Diffusion en direct</p>
+				<div class="item">
+					<IconTwitch />
+					<h4>Twitch</h4>
+					<p>Diffusion en direct</p>
+				</div>
 			</div>
 		</div>
 	</div>

@@ -86,3 +86,12 @@ h2 {
 .thin-br {
 	height: 10px;
 }
+
+.section-default-container {
+	display: flex;
+	justify-content: center;
+}
+
+.section-default-container > div {
+	max-width: 1250px;
+}
