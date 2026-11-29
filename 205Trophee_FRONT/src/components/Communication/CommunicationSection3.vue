@@ -1,5 +1,6 @@
 <script setup>
 import IconCamera from '../SVG/IconCamera.vue';
+import IconDatabase from '../SVG/IconDatabase.vue';
 import IconSatellite from '../SVG/IconSatellite.vue';
 import IconServer from '../SVG/IconServer.vue';
 import IconServerFull from '../SVG/IconServerFull.vue';
@@ -43,9 +44,12 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 				</div>
 
 				<div class="item">
-					<IconServer fill="var(--color-text)" />
-					<h4>Deux ZimaBoard</h4>
-					<p>Centralisation des flux</p>
+					<IconDatabase fill="var(--color-text)" />
+					<h4>Disque local de 2 To</h4>
+					<p>
+						Enregistrement continu<br>
+						même sans connection satellite
+					</p>
 				</div>
 			</div>
 
