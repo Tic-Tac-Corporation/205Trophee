@@ -84,6 +84,7 @@ h2 {
 	backdrop-filter: blur(5px);
 	font-size: large;
 	text-align: center;
+	color: white;
 }
 
 .screen-control {
