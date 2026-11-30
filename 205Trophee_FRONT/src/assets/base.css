@@ -55,6 +55,12 @@
 	--color-text-inverted: #ffffff;
 
 	--section-gap: 160px;
+
+	--trello-card-bg: white;
+	--trello-card-border: var(--vt-c-divider-light-2);
+	--trello-muted: #667085;
+	--trello-list-bg: #f0f2f5;
+	--trello-attachments: #edf0f2;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -69,6 +75,12 @@
 		--color-heading: var(--vt-c-text-dark-1);
 		--color-text: #ffffff;
 		--color-text-inverted: #000000;
+
+		--trello-card-bg: var(--vt-c-black);
+		--trello-card-border: var(--vt-c-divider-light-2);
+		--trello-muted: #667085;
+		--trello-list-bg: black;
+		--trello-attachments: black;
 	}
 }
 

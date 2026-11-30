@@ -82,7 +82,7 @@ defineProps({
 .card-count {
 	font-size: 0.75rem;
 	color: var(--trello-muted, #667085);
-	background: rgb(0 0 0 / 5%);
+	background: var(--trello-card-bg);
 	border-radius: 20px;
 	padding: 3px 8px;
 }

@@ -236,16 +236,16 @@ const checklistProgress = computed(() => {
 	font-size: 0.72rem;
 	padding: 4px 7px;
 	border-radius: 4px;
-	background: #edf0f2;
+	background: var(--trello-attachments);
 }
 
 .card-due.overdue {
-	background: #fee4e2;
+	background: var(--trello-attachments);
 	color: #b42318;
 }
 
 .card-due.completed {
-	background: #dcfae6;
+	background: var(--trello-attachments);
 	color: #067647;
 }
 
@@ -262,7 +262,7 @@ const checklistProgress = computed(() => {
 	overflow: hidden;
 	display: grid;
 	place-items: center;
-	background: #dce2e8;
+	background: var(--trello-attachments);
 	font-size: 0.7rem;
 	font-weight: 600;
 	margin-left: -4px;
@@ -277,7 +277,7 @@ const checklistProgress = computed(() => {
 
 .checklist-progress {
     color: #6b778c;
-    background: #e4e6ea;
+    background: var(--trello-attachments);
     padding: 3px 7px;
     border-radius: 4px;
 }
