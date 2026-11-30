@@ -25,8 +25,9 @@ a.no-link {
 	text-decoration: none;
 }
 
-a:hover {
-	border-color: #141414;
+a {
+	color: white !important;
+	border: none !important;
 }
 
 .MainView {
@@ -92,6 +93,6 @@ h2 {
 	justify-content: center;
 }
 
-.section-default-container > div {
+.section-default-container>div {
 	max-width: 1250px;
 }
