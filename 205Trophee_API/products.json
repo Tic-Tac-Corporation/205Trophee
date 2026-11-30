@@ -1,0 +1,707 @@
+[
+	{
+		"name": "Casquette Logo 205 PAYSAGE",
+		"slug": "casquette-205-paysage-bf25",
+		"description": "Casquette officielle floqués 100% coton",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Noir",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Casquette Logo 205 DTF",
+		"slug": "casquette-205-dtf-bf25",
+		"description": "Casquette officielle floqués 100% coton",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Noir",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Autocollant officiel 205 DTF",
+		"slug": "autocollant-officiel-205-dtf",
+		"description": "Autocollant officiel du 205 Trophée 2027.",
+		"category": "goodies",
+		"price": 0.50,
+		"images": [],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Autocollant officiel 205 PAYSAGE",
+		"slug": "autocollant-officiel-205-paysage",
+		"description": "Autocollant officiel du 205 Trophée 2027.",
+		"category": "goodies",
+		"price": 0.50,
+		"images": ["autocollant-officiel-205-PAYSAGE.jpg"],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet coton Logo 205 DTF",
+		"slug": "bonnet-205-dtf-bf050",
+		"description": "Bonnet officiel logo DTF 100% coton",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet coton Logo 205 PAYSAGE",
+		"slug": "bonnet-205-paysage-bf050",
+		"description": "Bonnet officiel logo PAYSAGE 100% coton",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet synthétique Logo 205 DTF",
+		"slug": "bonnet-205-dtf-at703",
+		"description": "Bonnet officiel logo DTF 100% synthétique",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet synthétique Logo 205 PAYSAGE",
+		"slug": "bonnet-205-paysage-at703",
+		"description": "Bonnet officiel logo PAYSAGE 100% synthétique",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet coton POMPON Logo 205 DTF",
+		"slug": "bonnet-pompon-205-dtf-bf450n",
+		"description": "Bonnet à pompon officiel logo DTF 100% coton",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet coton POMPON Logo 205 PAYSAGE",
+		"slug": "bonnet-pompon-205-paysage-bf450n",
+		"description": "Bonnet à pompon officiel logo PAYSAGE 100% coton",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet POMPON synthétique Logo 205 DTF",
+		"slug": "bonnet-205-pompon-dtf-at309",
+		"description": "Bonnet à pompon officiel logo DTF 100% synthétique",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "Bonnet POMPON synthétique Logo 205 PAYSAGE",
+		"slug": "bonnet-205-pompon-paysage-at309",
+		"description": "Bonnet à pompon officiel logo PAYSAGE 100% synthétique",
+		"category": "headwear",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#FFFFFF",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Graphite",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#F5F5DC",
+				"sizes": ["Taille unique"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": false
+	},
+	{
+		"name": "POLO officiel HOMME 205 Trophée 2027",
+		"slug": "polo-homme-officiel-205-bc470",
+		"description": "Polo homme officiel avec les deux logos 100% coton",
+		"category": "vêtement",
+		"price": 29.99,
+		"images": [],
+		"sexe": "homme",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Anthracite",
+				"colorCode": "#383E42",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#EDE8D0",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "POLO officiel FEMME 205 Trophée 2027",
+		"slug": "polo-femme-officiel-205-bc470",
+		"description": "Polo femme officiel avec les deux logos 100% coton",
+		"category": "vêtement",
+		"price": 29.99,
+		"images": [],
+		"sexe": "femme",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Anthracite",
+				"colorCode": "#383E42",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Beige",
+				"colorCode": "#EDE8D0",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Softshell officiel FEMME 205 Trophée 2027",
+		"slug": "softshell-femme-officiel-205-pk777",
+		"description": "Soft-Shell 2 couches FEMME officiel avec les deux logos 96% polyester/4% élasthanne. Intérieur: 100% polyester",
+		"category": "vêtement",
+		"price": 29.99,
+		"images": [],
+		"sexe": "femme",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["S", "M", "L", "XL", "XXL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["S", "M", "L", "XL", "XXL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Softshell officiel HOMME 205 Trophée 2027",
+		"slug": "softshell-homme-officiel-205-pk777",
+		"description": "Soft-Shell 2 couches HOMME officiel avec les deux logos 96% polyester/4% élasthanne. Intérieur: 100% polyester",
+		"category": "vêtement",
+		"price": 29.99,
+		"images": [],
+		"sexe": "homme",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Sweet capuche officiel UNISEXE 205 Trophée 2027",
+		"slug": "sweet-officiel-205-bc523",
+		"description": "Sweet à capuche officiel avec les deux logos 50% coton 50% polyester",
+		"category": "vêtement",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL"]
+			},
+			{
+				"color": "Gris Sombre",
+				"colorCode": "#A9A9A9",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Sweet capuche zippé officiel UNISEXE 205 Trophée 2027",
+		"slug": "sweet-zippé-officiel-205-jk297",
+		"description": "Sweet à capuche zippé officiel  avec les deux logos en polyester",
+		"category": "vêtement",
+		"price": 29.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL"]
+			},
+			{
+				"color": "Gris",
+				"colorCode": "grey",
+				"sizes": ["S", "M", "L", "XL", "XXL", "3XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "T-shirt officiel HOMME 205 Trophée 2027",
+		"slug": "t-shirt-homme-officiel-205-bc192",
+		"description": "T-shirt homme officiel  avec les deux logos 100% coton pré-rétréci, Lavable jusqu`à 40°C",
+		"category": "vêtement",
+		"price": 14.99,
+		"images": [],
+		"sexe": "homme",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL"]
+			},
+			{
+				"color": "Gris Sombre",
+				"colorCode": "#A9A9A9",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL"]
+			},
+			{
+				"color": "Sable",
+				"colorCode": "#C2B280",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "T-shirt officiel FEMME 205 Trophée 2027",
+		"slug": "t-shirt-femme-officiel-205-bc196",
+		"description": "T-shirt femme officiel  avec les deux logos 100% coton pré-rétréci, Lavable jusqu`à 40°C",
+		"category": "vêtement",
+		"price": 14.99,
+		"images": [],
+		"sexe": "femme",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL"]
+			},
+			{
+				"color": "Blanc",
+				"colorCode": "#FFFFFF",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL"]
+			},
+			{
+				"color": "Gris Sombre",
+				"colorCode": "#A9A9A9",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+			},
+			{
+				"color": "Sable",
+				"colorCode": "#C2B280",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Doudoune sans manches unisexe 205 Trophée 2027",
+		"slug": "doudoune-officiel-205-bc644",
+		"description": "Doudoune sans manches officiel avec les deux logos 100% nylon, Rembourrage 100% polyester Doublure 100% polyester, Revêtement déperlant",
+		"category": "vêtement",
+		"price": 59.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Pantalon unisexe DTF 205 Trophée 2027",
+		"slug": "pantalon-officiel-205-dtf-k7021",
+		"description": "Pantalon officiel avec le logo DTF, 80% coton / 20% polyester",
+		"category": "vêtement",
+		"price": 59.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Gris Sombre",
+				"colorCode": "#A9A9A9",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Pantalon unisexe PAYSAGE 205 Trophée 2027",
+		"slug": "pantalon-officiel-205-paysage-k7021",
+		"description": "Pantalon officiel avec le logo PAYSAGE, 80% coton / 20% polyester",
+		"category": "vêtement",
+		"price": 59.99,
+		"images": [],
+		"sexe": "unisexe",
+		"variants": [
+			{
+				"color": "Noir",
+				"colorCode": "#000000",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			},
+			{
+				"color": "Gris Sombre",
+				"colorCode": "#A9A9A9",
+				"sizes": ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "MUG 205 DTF",
+		"slug": "mug-officiel-205-dtf",
+		"description": "Mug en céramique 350 ml intérieur orange logo DTF",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"variants": [
+			{
+				"color": "Blanc centre orange",
+				"colorCode": "#FFFFFF",
+				"sizes": ["350 ml"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "MUG 205 PAYSAGE",
+		"slug": "mug-officiel-205-paysage",
+		"description": "Mug en céramique 350 ml intérieur bleu clair logo PAYSAGE",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"variants": [
+			{
+				"color": "Blanc centre bleu",
+				"colorCode": "#FFFFFF",
+				"sizes": ["350 ml"]
+			}
+		],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "FLAMME DTF",
+		"slug": "flamme-officiel-205-dtf",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "PORTE CLEF DTF",
+		"slug": "porte-clef-officiel-205-dtf",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "PORTE CLEF PAYSAGE",
+		"slug": "porte-clef-officiel-205-paysage",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "PATCH Brodé DTF",
+		"slug": "patch-officiel-205-dtf",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "PATCH Brodé PAYSAGE",
+		"slug": "patch-officiel-205-paysage",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Décapsuleur PAYSAGE",
+		"slug": "decapsuleur-officiel-205-paysage",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	},
+	{
+		"name": "Décapsuleur DTF",
+		"slug": "decapsuleur-officiel-205-dtf",
+		"category": "goodies",
+		"price": 4.99,
+		"images": [],
+		"isActive": true,
+		"isFeatured": true
+	}
+]
