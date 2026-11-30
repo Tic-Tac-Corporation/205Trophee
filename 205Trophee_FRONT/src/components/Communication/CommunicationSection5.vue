@@ -1,8 +1,8 @@
 <script setup>
 import PhotoCarrousel from '../Carrousel/PhotoCarrousel.vue';
-import photoCarrouselList from '@/utils/photoCarrousel.js';
+import photoCarrouselList from '@/utils/photoCarrouselCom.js';
 
-const photoModules = import.meta.glob('/src/assets/carrousel/*.{jpg,jpeg,png,webp}', {
+const photoModules = import.meta.glob('/src/assets/carrouselCom/*.{jpg,jpeg,png,webp}', {
     eager: true,
     import: 'default',
 });
