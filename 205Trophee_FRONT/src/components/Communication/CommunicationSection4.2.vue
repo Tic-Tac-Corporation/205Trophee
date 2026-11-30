@@ -4,7 +4,7 @@
 <template>
 	<div class="section-default-container text-padding">
 		<div class="communication-container">
-			<img src="@/assets/carrousel/IMG_4153.jpeg" alt="Dispositif de communication embarqué" />
+			<img src="@/assets/com_section4.2.png" alt="Dispositif de communication embarqué" />
 			<div>
 				<h4 class="text-orange">Téléphonie embarquée</h4>
 				<h2>Garder le contact hors réseau</h2>
