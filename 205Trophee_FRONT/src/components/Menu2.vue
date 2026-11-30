@@ -12,6 +12,10 @@ const triggerMenu = () => {
 
 	return;
 }
+
+const closeMenu = () => {
+	return menuIsTriggered.value = false;
+}
 </script>
 
 <template>
@@ -27,12 +31,12 @@ const triggerMenu = () => {
 			</div>
 
 			<div class="menu-content">
-				<RouterLink to="/">Accueil</RouterLink>
-				<RouterLink to="/project">Le Projet</RouterLink>
-				<RouterLink to="/car">La Préparation</RouterLink>
-				<RouterLink to="/com">Le Système de Diffusion</RouterLink>
-				<RouterLink to="/sponsors">Sponsors</RouterLink>
-				<RouterLink to="/shop">La boutique</RouterLink>
+				<RouterLink @click="closeMenu" to="/">Accueil</RouterLink>
+				<RouterLink @click="closeMenu" to="/project">Le Projet</RouterLink>
+				<RouterLink @click="closeMenu" to="/car">La Préparation</RouterLink>
+				<RouterLink @click="closeMenu" to="/com">Le Système de Diffusion</RouterLink>
+				<RouterLink @click="closeMenu" to="/sponsors">Sponsors</RouterLink>
+				<RouterLink @click="closeMenu" to="/shop">La boutique</RouterLink>
 			</div>
 		</div>
 	</header>

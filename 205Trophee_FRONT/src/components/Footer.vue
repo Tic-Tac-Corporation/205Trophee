@@ -36,9 +36,8 @@ import FollowItem from './FollowItem.vue';
 footer {
 	background-color: #141414;
 	display: flex;
-	flex-wrap: wrap;
 	gap: 5em;
-	justify-content: space-between;
+	justify-content: center;
 	color: white;
 }
 
@@ -54,6 +53,7 @@ div.title-container {
 
 div.links a {
 	font-size: smaller;
+	white-space: nowrap;
 }
 
 div.follow {
@@ -66,5 +66,11 @@ div.follow div.follow-items-container {
 	flex-wrap: wrap;
 	gap: 1em;
 	justify-content: center;
+}
+
+@media (max-width: 900px) {
+	footer {
+		flex-wrap: wrap;
+	}
 }
 </style>
