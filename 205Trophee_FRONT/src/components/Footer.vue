@@ -7,14 +7,16 @@ import FollowItem from './FollowItem.vue';
 		<div class="title-container">
 			<h1 class="russo-one">205 DTF</h1>
 			<p>
-				Suivez la préparation de notre Peugeot 205, les coulisses du projet et notre aventure sur les pistes marocaines. Une aventure humaine, mécanique et technologique à partager ensemble.
+				Suivez la préparation de notre Peugeot 205, les coulisses du projet et notre aventure sur les pistes
+				marocaines. <br>
+				Une aventure humaine, mécanique et technologique à partager ensemble.
 			</p>
 		</div>
 
 		<div class="links">
 			<h2 class="russo-one">Liens</h2>
-			<a href="https://205trophee.com/">Site Officiel</a>
 			<RouterLink to="/contact">Nous Contacter</RouterLink>
+			<a href="https://205trophee.com/">Site Officiel du 205 Trophée</a>
 		</div>
 
 		<div class="follow">
@@ -40,7 +42,7 @@ footer {
 	color: white;
 }
 
-footer > div {
+footer>div {
 	display: flex;
 	flex-direction: column;
 	gap: 1.6em;
@@ -63,5 +65,6 @@ div.follow div.follow-items-container {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 1em;
+	justify-content: center;
 }
 </style>

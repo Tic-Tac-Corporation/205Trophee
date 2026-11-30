@@ -7,7 +7,23 @@ import Odometer from '@/components/FirstPage/Odometer.vue';
 <template>
 	<main class="MainView">
 		<FirstPageTop />
-		<Odometer future-date="2027-05-02T14:00:00" />
+		<div class="odometer-container">
+			<Odometer future-date="2027-05-02T14:00:00" />
+		</div>
 		<FirstPageMiddle1 />
 	</main>
 </template>
+
+<style scoped>
+@media (max-width: 1024px) and (min-width: 574px) {
+	.odometer-container {
+		margin-top: 8em;
+	}
+}
+
+@media (max-width: 573px) {
+	.odometer-container {
+		margin-top: 12em;
+	}
+}
+</style>

@@ -46,6 +46,11 @@ select {
 	color: var(--color-text);
 }
 
+option {
+	background-color: var(--color-background);
+	color: var(--color-text);
+}
+
 .input-contain {
 	position: relative;
 	padding-top: 1.5em;

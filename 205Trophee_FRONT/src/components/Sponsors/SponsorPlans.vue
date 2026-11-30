@@ -13,62 +13,62 @@ import IconStar from '../SVG/IconStar.vue';
 			<div class="item">
 				<div>
 					<IconStar :size="60" fill="#FFFFFF" />
+					<div>
+						<h4>Essentiel</h4>
+						<h4>à partir de <span class="text-orange">250 €</span></h4>
+					</div>
 				</div>
-				<div>
-					<h4>Essentiel</h4>
-					<h4>à partir de <span class="text-orange">250 €</span></h4>
-					<ul>
-						<li>Présence sur nos réseaux sociaux</li>
-						<li>Page partenaire site</li>
-						<li>Logo sur une zone grise</li>
-					</ul>
-				</div>
+				<ul>
+					<li>Présence sur nos réseaux sociaux</li>
+					<li>Page partenaire site</li>
+					<li>Logo sur une zone grise</li>
+				</ul>
 			</div>
 
 			<div class="item">
 				<div>
 					<IconMedal :size="60" fill="#FFFFFF" />
+					<div>
+						<h4>Soutien</h4>
+						<h4>à partir de <span class="text-orange">500 €</span></h4>
+					</div>
 				</div>
-				<div>
-					<h4>Soutien</h4>
-					<h4>à partir de <span class="text-orange">500 €</span></h4>
-					<ul>
-						<li>Formule essentielle</li>
-						<li>Logo sur une zone bleue</li>
-						<li>Présence sur nos directs Twitch et Youtube</li>
-					</ul>
-				</div>
+				<ul>
+					<li>Formule essentielle</li>
+					<li>Logo sur une zone bleue</li>
+					<li>Présence sur nos directs Twitch et Youtube</li>
+				</ul>
 			</div>
 
 			<div class="item">
 				<div>
 					<IconMedal :size="60" fill="#FFFFFF" />
+					<div>
+						<h4>Premium</h4>
+						<h4>à partir de <span class="text-orange">1000 €</span></h4>
+					</div>
 				</div>
-				<div>
-					<h4>Premium</h4>
-					<h4>à partir de <span class="text-orange">1000 €</span></h4>
-					<ul>
-						<li>Formule soutien</li>
-						<li>Logo sur une zone orange</li>
-						<li>Présence sur les tenues</li>
-					</ul>
-				</div>
+				<ul>
+					<li>Formule soutien</li>
+					<li>Logo sur une zone orange</li>
+					<li>Présence sur les tenues</li>
+				</ul>
 			</div>
 
 			<div class="item">
 				<div>
 					<IconCrown :size="60" fill="#FFFFFF" />
+					<div>
+						<h4>Partenaire</h4>
+						<h4>à partir de <span class="text-orange">1500 €</span></h4>
+					</div>
 				</div>
-				<div>
-					<h4>Partenaire</h4>
-					<h4>à partir de <span class="text-orange">1500 €</span></h4>
-					<ul>
-						<li>Formule premium</li>
-						<li>Emplacement principal en zone violette</li>
-						<li>Mise en avant dédié sur site</li>
-						<li>Contenues et actions dédiées pendant la préparation du raid</li>
-					</ul>
-				</div>
+				<ul>
+					<li>Formule premium</li>
+					<li>Emplacement principal en zone violette</li>
+					<li>Mise en avant dédié sur site</li>
+					<li>Contenues et actions dédiées pendant la préparation du raid</li>
+				</ul>
 			</div>
 		</div>
 
@@ -101,15 +101,24 @@ import IconStar from '../SVG/IconStar.vue';
 	padding: 1em;
 	border: 3px solid var(--color-orange);
 	border-radius: 0.5em;
-	display: flex;
-	gap: 2em;
-	min-width: 250px;
+	min-width: 300px;
 	position: relative;
 	background-color: var(--color-border);
 }
 
+.item>div {
+	display: flex;
+	gap: 1em;
+}
+
+.item h4 {
+	white-space: nowrap;
+}
+
 .item ul {
 	font-size: larger;
+	list-style-type: none;
+	padding: 0;
 }
 
 .item:nth-child(1) {

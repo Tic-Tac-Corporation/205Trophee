@@ -123,6 +123,7 @@ h2 {
 div.item div.flex {
 	display: flex;
 	justify-content: center;
+	gap: 1em;
 }
 
 .space {

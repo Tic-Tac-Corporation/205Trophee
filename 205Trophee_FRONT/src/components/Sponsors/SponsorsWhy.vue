@@ -8,25 +8,25 @@ const items = [
 	{
 		icon: IconTeam,
 		title: "Une aventure humaine",
-		text: "Un projet porté par une équipe passionée, engagée et de terrain.",
+		text: "Soutenez deux amis engagés dans un défi mécanique, solidaire et humain jusqu’aux pistes marocaines.",
 		color: "var(--color-text)"
 	},
 	{
 		icon: IconEye,
-		title: "Une visibilité durable",
-		text: "Une présence avant, pendant et après le raid sur plusieurs supports.",
+		title: "Une visibilité tout au long du projet",
+		text: "Profitez d’une présence sur nos supports de communication avant, pendant et après le 205 Trophée 2027.",
 		color: "var(--color-orange)"
 	},
 	{
 		icon: IconStar,
-		title: "Un projet différenciant",
-		text: "Automobile, aventure, solidarité : des valeurs fortes et authentiques autour d'un projet unique.",
+		title: "Un projet qui se démarque",
+		text: "Associez votre image à une Peugeot 205 familiale, une mission solidaire et un système de diffusion conçu pour partager l’aventure depuis le terrain.",
 		color: "var(--color-text)"
 	},
 	{
 		icon: IconGpsMarker,
-		title: "Un ancrage local",
-		text: "Un projet né en Isère, soutenant une action solidaire concrète au Maroc.",
+		title: "Un partenariat de proximité",
+		text: "Rejoignez un projet né en Isère et construisez avec nous une collaboration concrète, adaptée à votre entreprise et à vos valeurs.",
 		color: "var(--color-text)"
 	}
 ];

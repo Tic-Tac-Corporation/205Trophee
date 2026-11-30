@@ -33,16 +33,4 @@ import Card from '../SecondPage/Card.vue';
 h1 {
 	margin-bottom: 1.5em;
 }
-
-@media (max-width: 1024px) and (min-width: 574px) {
-	.container {
-		margin-top: 6em;
-	}
-}
-
-@media (max-width: 573px) {
-	.container {
-		margin-top: 12em;
-	}
-}
 </style>

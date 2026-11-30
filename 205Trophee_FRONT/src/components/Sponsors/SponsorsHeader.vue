@@ -14,7 +14,7 @@ import dossier from '@/assets/Dossier-final-v2.pdf';
 					<br>
 					<span>L'aventure ensemble</span>
 				</div>
-				<div class="header-subtitle">
+				<div class="header-subtitle russo-one">
 					<br>
 					Notre projet recherche ses premiers partenaires<br>
 					pour accompagner la préparation de la Peugeot 205,<br>

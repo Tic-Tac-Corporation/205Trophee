@@ -49,7 +49,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-	<div class="countdown-container">
+	<div class="countdown-container russo-one">
 		<div>
 			<div class="countdown-digit">
 				<span class="digit-value">Départ dans :</span>
@@ -75,16 +75,13 @@ onBeforeUnmount(() => {
 <style scoped>
 .countdown-container {
 	padding: 0.3em;
-	background: #141414;
 	width: 100%;
-	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-	color: white;
+	color: var(--color-text);
 	display: flex;
 	flex-wrap: wrap;
 	gap: 10px;
 	justify-content: center;
 	align-items: center;
-
 }
 
 .countdown-container > div:last-child {
@@ -107,7 +104,7 @@ onBeforeUnmount(() => {
 
 .digit-label {
 	font-size: 80%;
-	color: #aaa;
+	color: var(--color-text);
 	text-transform: uppercase;
 	position: relative;
 	bottom: 10px;

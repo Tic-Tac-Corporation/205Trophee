@@ -11,7 +11,7 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 		<div class="communication-container">
 			<div class="frame">
 				<div class="screen">
-					<img src="@/assets/vuePP.jpg" alt="Dispositif de communication embarqué" />
+					<video src="@/assets/Video/Extraitroulage.mp4" autoplay muted loop></video>
 					<div class="screen-overlay">
 						<IconTwitch :size="50" />
 						<div>Hors Ligne - Prochains essais à venir</div>
@@ -29,13 +29,19 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 			<div>
 				<h2>vivre le raid en <span class="text-orange">direct</span></h2>
 				<p>
-					La Peugeot disposera également d'un téléphone analogique embarqué. Une passerelle AudioCodes
-					installée dans le véhicule raccordera le poste analogique au trunk SIP transporté par la connection
-					Starlink.
+					Les essais du système puis certains moments du raid seront retransmis sur Twitch.
+					La continuité du direct dépendra de la disponibilité de la liaison Starlink et des conditions
+					rencontrées sur le terrain.
 					<div class="thin-br" />
-					Cette installation permettra de passer et de recevoir des appels lorsque la voiture se trouvera hors
-					de portée des réseaux cellulaires traditionnels.
+					Lorsque la diffusion sera indisponible, les images continueront d’être enregistrées localement afin
+					d'être publiées ultérieurement.
 				</p>
+
+				<br>
+				<a href="https://205dtf.fr/twitch" target="_blank">
+					<IconTwitch :size="30" />
+					<span>Rejoindre notre chaîne Twitch</span>
+				</a>
 			</div>
 		</div>
 	</div>
@@ -49,14 +55,25 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 	max-width: 1250px;
 }
 
-img {
-	max-height: 40vh;
-	max-width: 80vw;
-	border-radius: 1em;
-}
-
 h2 {
 	text-align: left;
+}
+
+video {
+	object-fit: cover;
+	width: 100%;
+}
+
+a {
+	background-color: var(--color-orange);
+	display: flex;
+	gap: 1em;
+	padding: 0.3em 0.7em;
+	border-radius: 0.3em;
+	width: fit-content;
+	outline: none;
+	text-decoration: none;
+	border: none;
 }
 
 .frame {
@@ -68,6 +85,8 @@ h2 {
 .screen {
 	width: 100%;
 	position: relative;
+	border-radius: 1em;
+	overflow: hidden;
 }
 
 .screen-overlay {
@@ -116,7 +135,7 @@ h2 {
 	background-color: var(--color-orange);
 	width: 20%;
 	height: 100%;
-	animation: 30s player linear infinite;
+	animation: 33s player linear infinite;
 }
 
 @media (max-width: 1300px) {

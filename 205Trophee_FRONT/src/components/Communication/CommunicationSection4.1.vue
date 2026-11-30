@@ -4,7 +4,7 @@
 <template>
 	<div class="section-default-container text-padding">
 		<div class="communication-container">
-			<img src="@/assets/carrousel/IMG_4153.jpeg" alt="Dispositif de communication embarqué" />
+			<img src="@/assets/com_section4.1.jpg" alt="Dispositif de communication embarqué" />
 			<div>
 				<h4 class="text-orange">Le poste de diffusion embarqué</h4>
 				<h2>Tout contrôler depuis la voiture</h2>

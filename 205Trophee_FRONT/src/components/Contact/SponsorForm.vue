@@ -10,12 +10,10 @@ const API_URL = `${import.meta.env.VITE_API_URL}/api/contact`
 const successMessage = ref('');
 const errorMessage = ref('');
 const sponsorshipTypes = ref([
+	"Financier (Essentiel)",
+	"Financier (Soutien)",
+	"Financier (Premium)",
 	"Financier (Partenaire)",
-	"Financier (Partenaire Premium)",
-	"Financier (Partenaire Principal)",
-	"Prêt de matériel",
-	"Coup de main",
-	"Relais du projet",
 	"Don de fournitures",
 	"Autre",
 ]);

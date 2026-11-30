@@ -13,7 +13,7 @@ const items = [
 	{
 		icon: IconTool,
 		title: "Soutien matériel",
-		text: "Fournir des pièces, des équipements, des outils ou des consommables."
+		text: "Fournitures Scolaires (Cartable, stylos, feutres, ciseaux, gommes ...) / Matériel médical de premiers soins (pansements, bandage, désinfectants etc ...)"
 	}
 ];
 </script>
