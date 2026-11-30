@@ -64,11 +64,12 @@ const emit = defineEmits(['click']);
 	border: 1px solid var(--color-orange);
 	border-radius: 0.7em;
 	background-color: rgba(255, 255, 255, 0.5);
-	color: var(--color-text);
+	color: black;
 	padding: 0.7em;
 	font-size: smaller;
 	backdrop-filter: blur(3px);
 	min-width: 240px;
+	z-index: 9;
 }
 
 .dot-container.left .dot-content {
