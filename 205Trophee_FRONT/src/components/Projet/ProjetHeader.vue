@@ -37,6 +37,7 @@ header .header-background {
 }
 
 header .header-title {
+	max-width: 100vw;
 	text-transform: uppercase;
 	font-size: 5em;
 	font-weight: bold;
@@ -52,7 +53,8 @@ header .header-title span {
 
 @media (max-width: 1024px) {
 	header .header-title {
-		margin-left: 1em;
+		padding: 0.2em;
+		margin-left: 0em;
 		font-size: 3em;
 	}
 }
