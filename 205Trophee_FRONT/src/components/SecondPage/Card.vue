@@ -24,7 +24,7 @@ const bgStyle = computed(() => ({
 
 <template>
 	<RouterLink class="card-container no-link" :to="link">
-		<h2 class="link">{{ title }}</h2>
+		<h3 class="link">{{ title }}</h3>
 		<div class="background" :style="bgStyle">
 			<div class="title">
 				<span>{{ title }}</span>
@@ -37,8 +37,8 @@ const bgStyle = computed(() => ({
 .card-container {
 	min-width: 300px;
 	width: 30%;
-	max-height: 50vh;
-	height: 50vh;
+	max-height: 40vh;
+	height: 40vh;
 	cursor: pointer;
 }
 
@@ -46,7 +46,7 @@ div.background {
 	background-position: center;
 	background-repeat: no-repeat;
 	background-size: cover;
-	height: calc(50vh - 4em);
+	height: calc(40vh - 4em);
 	border-radius: 0.3em;
 	overflow: hidden;
 }
@@ -54,15 +54,17 @@ div.background {
 div.title {
 	transition: all 0.2s ease-in-out;
 	opacity: 0;
-	font-size: 50px;
+	font-size: 30px;
 	color: white;
 	width: 100%;
 	height: 102%;
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	backdrop-filter: blur(4px);
+	backdrop-filter: blur(2px);
 	user-select: none;
+	text-shadow: 2px 2px 5px rgba(0, 0, 0, 1);
+	padding: 1em;
 }
 
 div.title span {
@@ -89,13 +91,6 @@ div.title span {
 
 	div.background {
 		height: calc(35vh - 2em);
-	}
-
-	div.title {
-		padding: 1em;
-		font-size: 30px;
-		text-shadow: 2px 2px 5px rgba(0, 0, 0, 1);
-		backdrop-filter: blur(2px);
 	}
 
 	.card-container div.title {
