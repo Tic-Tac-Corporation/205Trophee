@@ -75,4 +75,19 @@ const emit = defineEmits(['click']);
 .dot-container.left .dot-content {
 	right: 240px;
 }
+
+
+@media (max-width: 576px) {
+	.dot-content {
+		padding: 0.2em;
+		max-width: 150px !important;
+		min-width: 150px !important;
+		width: 150px;
+		font-size: small;
+	}
+
+	.dot-container.left .dot-content {
+		right: 150px;
+	}
+}
 </style>
