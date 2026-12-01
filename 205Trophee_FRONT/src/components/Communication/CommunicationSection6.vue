@@ -100,7 +100,6 @@ a {
 	transform: translate(-50%, -50%);
 	width: 100%;
 	height: 100%;
-	backdrop-filter: blur(5px);
 	font-size: large;
 	text-align: center;
 	color: white;
