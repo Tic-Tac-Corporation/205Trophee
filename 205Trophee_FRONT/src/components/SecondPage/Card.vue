@@ -42,21 +42,12 @@ const bgStyle = computed(() => ({
 	cursor: pointer;
 }
 
-@media (max-width: 1024px) {
-	.card-container {
-		max-width: 70vw;
-		width: 100%;
-		max-height: 50vh;
-		height: 50vh;
-	}
-}
-
 div.background {
 	background-position: center;
 	background-repeat: no-repeat;
 	background-size: cover;
 	height: calc(50vh - 4em);
-	border-radius: 0.7em;
+	border-radius: 0.3em;
 	overflow: hidden;
 }
 
@@ -66,7 +57,7 @@ div.title {
 	font-size: 50px;
 	color: white;
 	width: 100%;
-	height: 100%;
+	height: 102%;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -86,5 +77,33 @@ div.title span {
 
 .card-container:hover div.title {
 	opacity: 1;
+}
+
+@media (max-width: 1024px) {
+	.card-container {
+		max-width: 50vw;
+		width: 100%;
+		max-height: 32vh;
+		height: 32vh;
+	}
+
+	div.background {
+		height: calc(35vh - 2em);
+	}
+
+	div.title {
+		padding: 1em;
+		font-size: 30px;
+		text-shadow: 2px 2px 5px rgba(0, 0, 0, 1);
+		backdrop-filter: blur(2px);
+	}
+
+	.card-container div.title {
+		opacity: 1;
+	}
+
+	.link {
+		display: none;
+	}
 }
 </style>
