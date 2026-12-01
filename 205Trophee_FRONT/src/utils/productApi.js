@@ -15,7 +15,7 @@ export const getProducts = async (filters = {}) => {
 
 	const query = params.toString();
 
-	const url = `${API_URL}/api/products${query ? `?${query}` : ''}`;
+	const url = `${API_URL}/products${query ? `?${query}` : ''}`;
 
 	try {
 		const response = await fetch(url);
@@ -37,7 +37,7 @@ export const getProducts = async (filters = {}) => {
 export const getProductBySlug = async (slug) => {
 	try {
 		const response = await fetch(
-			`${API_URL}/api/products/${encodeURIComponent(slug)}`
+			`${API_URL}/products/${encodeURIComponent(slug)}`
 		);
 
 		const result = await response.json();

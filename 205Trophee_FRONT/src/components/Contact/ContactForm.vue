@@ -5,7 +5,7 @@ import CustomSelect from '../Form/customSelect.vue';
 import CustomTextarea from '../Form/customTextarea.vue';
 import CustomSubmit from '../Form/customSubmit.vue';
 
-const API_URL = `${import.meta.env.VITE_API_URL}/api/contact`
+const API_URL = `${import.meta.env.VITE_API_URL}/contact`
 
 const successMessage = ref('');
 const errorMessage = ref('');
