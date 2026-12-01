@@ -55,7 +55,7 @@ const props = defineProps({
 
 .pilote-firstname,
 .pilote-lastname {
-	color: black;
+	color: var(--color-text);
 }
 
 .pilote-lastname {

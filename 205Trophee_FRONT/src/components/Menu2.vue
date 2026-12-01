@@ -73,7 +73,7 @@ header * {
 .menu-content,
 .menu-logo-container {
 	width: fit-content;
-	background-color: var(--color-background);
+	background-color: var(--color-text-inverted);
 	padding: 0.3em 1.2em;
 	display: flex;
 	gap: 1.2em;

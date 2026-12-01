@@ -8,7 +8,7 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 <template>
 	<div class="projet-infos text-margin">
 		<div class="info">
-			<IconGroup :size="60" />
+			<IconGroup :size="60" fill="var(--color-text)" />
 			<div>
 				<div class="number">2</div>
 				<div>Membres D'équipage</div>
@@ -16,7 +16,7 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 		</div>
 
 		<div class="info">
-			<IconCar :size="60" />
+			<IconCar :size="60" fill="var(--color-text)" />
 			<div>
 				<div class="number">1</div>
 				<div>Peugeot 205</div>
@@ -24,7 +24,7 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 		</div>
 
 		<div class="info">
-			<IconEuro :size="60" />
+			<IconEuro :size="60" fill="var(--color-text)" />
 			<div>
 				<div class="number">13 000 €</div>
 				<div>Budget Prévisionnel</div>
@@ -32,7 +32,7 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 		</div>
 
 		<div class="info">
-			<IconHandshake :size="60" />
+			<IconHandshake :size="60" fill="var(--color-text)" />
 			<div>
 				<div class="number">1</div>
 				<div>mission humanitaire</div>
@@ -49,11 +49,11 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 	justify-content: space-evenly;
 	position: relative;
 	bottom: 2.5em;
-	background-color: white;
+	background-color: var(--color-text-inverted);
 	-webkit-box-shadow: 0px 0px 15px -5px #000000;
 	box-shadow: 0px 0px 15px -5px #000000;
 	border-radius: 7px;
-	color: black;
+	color: var(--color-text);
 }
 
 .info {

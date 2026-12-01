@@ -60,7 +60,7 @@ video {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 1.5em 6em;
-	background-color: white;
+	background-color: var(--color-text-inverted);
 	border-top-right-radius: 5em;
 	height: fit-content;
 }
