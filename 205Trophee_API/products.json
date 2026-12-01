@@ -10,22 +10,22 @@
 		"variants": [
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Blanc",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#FFFFFF",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Noir",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -43,22 +43,22 @@
 		"variants": [
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Blanc",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#FFFFFF",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Noir",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -96,17 +96,17 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -124,17 +124,17 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -152,22 +152,22 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Blanc",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#FFFFFF",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -185,22 +185,22 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Blanc",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#FFFFFF",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -218,7 +218,7 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -236,7 +236,7 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -254,22 +254,22 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Blanc",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#FFFFFF",
 				"sizes": ["Taille unique"]
 			}
 		],
@@ -287,22 +287,22 @@
 		"variants": [
 			{
 				"color": "Noir",
-				"colorCode": "#FFFFFF",
+				"colorCode": "#000000",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Graphite",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#262A2B",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Beige",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#EDE8D0",
 				"sizes": ["Taille unique"]
 			},
 			{
 				"color": "Blanc",
-				"colorCode": "#F5F5DC",
+				"colorCode": "#FFFFFF",
 				"sizes": ["Taille unique"]
 			}
 		],
