@@ -119,7 +119,7 @@ a {
 	}
 
 	.menu-container {
-		background-color: var(--color-background);
+	background-color: var(--color-text-inverted);
 		padding: 0.3em;
 		align-items: flex-start;
 		flex-direction: column;
