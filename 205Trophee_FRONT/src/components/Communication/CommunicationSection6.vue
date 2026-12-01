@@ -11,7 +11,7 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 		<div class="communication-container">
 			<div class="frame">
 				<div class="screen">
-					<video src="@/assets/Video/Extraitroulage.mp4" autoplay muted loop></video>
+					<video src="@/assets/Video/Extraitroulage.mp4" autoplay muted loop playsinline></video>
 					<div class="screen-overlay">
 						<IconTwitch :size="50" />
 						<div>Hors Ligne - Prochains essais à venir</div>
