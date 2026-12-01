@@ -23,7 +23,7 @@ const bgStyle = computed(() => ({
 </script>
 
 <template>
-	<RouterLink class="card-container no-link" :to="link">
+	<RouterLink class="card-container no-link russo-one" :to="link">
 		<h3 class="link">{{ title }}</h3>
 		<div class="background" :style="bgStyle">
 			<div class="title">
