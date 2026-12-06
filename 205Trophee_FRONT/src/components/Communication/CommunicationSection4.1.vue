@@ -9,7 +9,7 @@
 				<h4 class="text-orange">Le poste de diffusion embarqué</h4>
 				<h2>Tout contrôler depuis la voiture</h2>
 				<p>
-					Installée devant la place passager, tal tablette constitue le point de contrôle du système.
+					Installée devant la place passager, la tablette constitue le point de contrôle du système.
 					Elle permet de consulter les deux caméras, de vérifier l'enregistrement local et de suivre l'état de
 					la liaison Starlink.
 					<div class="thin-br" />
