@@ -4,19 +4,19 @@ import photoCarrouselList from '@/utils/photoCarrouselCom.js';
 import SectionTitle from '../SectionTitle.vue';
 
 const photoModules = import.meta.glob('/src/assets/carrouselCom/*.{jpg,jpeg,png,webp}', {
-    eager: true,
-    import: 'default',
+	eager: true,
+	import: 'default',
 });
 
 const photos = photoCarrouselList.map((filename, index) => {
-    const imagePath = Object.keys(photoModules).find(path =>
-        path.endsWith(`/${filename}`)
-    );
+	const imagePath = Object.keys(photoModules).find(path =>
+		path.endsWith(`/${filename}`)
+	);
 
-    return {
-        src: imagePath ? photoModules[imagePath] : null,
-        alt: `Photo ${index + 1}`,
-    };
+	return {
+		src: imagePath ? photoModules[imagePath] : null,
+		alt: `Photo ${index + 1}`,
+	};
 }).filter(photo => photo.src);
 
 </script>

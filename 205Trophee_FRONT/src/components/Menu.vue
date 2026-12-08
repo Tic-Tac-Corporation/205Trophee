@@ -3,9 +3,6 @@ import { RouterLink } from 'vue-router';
 import IconMenu from './icons/IconMenu.vue';
 import { ref } from 'vue';
 import IconLogo from './icons/IconLogo.vue';
-import IconTwitch from './SVG/IconTwitch.vue';
-import IconYoutube from './SVG/IconYoutube.vue';
-import IconInstagram from './SVG/IconInstagram.vue';
 import FollowItem from './FollowItem.vue';
 
 const menuIsTriggered = ref(false);

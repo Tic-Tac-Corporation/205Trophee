@@ -1,7 +1,6 @@
 <script setup>
 import SectionTitle from '../SectionTitle.vue';
 import IconHandshake from '../SVG/IconHandshake.vue';
-
 </script>
 
 <template>

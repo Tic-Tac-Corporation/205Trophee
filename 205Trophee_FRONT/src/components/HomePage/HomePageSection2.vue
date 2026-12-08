@@ -1,5 +1,4 @@
 <script setup>
-import Card from '../SecondPage/Card.vue';
 import IconCar from '../SVG/IconCar.vue';
 import IconHandshake from '../SVG/IconHandshake.vue';
 import IconTools from '../SVG/IconTools.vue';

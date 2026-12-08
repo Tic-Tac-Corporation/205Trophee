@@ -5,11 +5,11 @@ import { onBeforeMount, ref } from 'vue';
 
 const ProductsList = ref([]);
 
-onBeforeMount(() => {
-	getProducts().then((products) => {
-		ProductsList.value = products;
-	});
-})
+// onBeforeMount(() => {
+// 	getProducts().then((products) => {
+// 		ProductsList.value = products;
+// 	});
+// })
 </script>
 
 <template>

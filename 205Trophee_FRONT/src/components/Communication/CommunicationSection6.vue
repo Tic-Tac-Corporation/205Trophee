@@ -4,7 +4,6 @@ import IconFullScreen from '../SVG/IconFullScreen.vue';
 import IconGear from '../SVG/IconGear.vue';
 import IconPlay from '../SVG/IconPlay.vue';
 import IconTwitch from '../SVG/IconTwitch.vue';
-
 </script>
 
 <template>

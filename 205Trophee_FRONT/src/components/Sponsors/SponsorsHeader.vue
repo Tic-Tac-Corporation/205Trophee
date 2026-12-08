@@ -2,7 +2,6 @@
 import IconDownload from '../SVG/IconDownload.vue';
 
 import dossier from '@/assets/Dossier-final-v2.pdf';
-
 </script>
 
 <template>

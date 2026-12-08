@@ -4,7 +4,6 @@ import IconCamera from '../SVG/IconCamera.vue';
 import IconDatabase from '../SVG/IconDatabase.vue';
 import IconSatellite from '../SVG/IconSatellite.vue';
 import IconTabletAndPhone from '../SVG/IconTabletAndPhone.vue';
-
 </script>
 
 <template>

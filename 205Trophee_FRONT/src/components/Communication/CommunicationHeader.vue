@@ -1,6 +1,3 @@
-<script setup>
-</script>
-
 <template>
 	<header>
 		<div class="new-section-default-container text-padding header-background">

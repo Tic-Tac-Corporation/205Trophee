@@ -6,7 +6,6 @@ import IconSatellite from '../SVG/IconSatellite.vue';
 import IconServer from '../SVG/IconServer.vue';
 import IconServerFull from '../SVG/IconServerFull.vue';
 import IconTwitch from '../SVG/IconTwitch.vue';
-
 </script>
 
 <template>

@@ -3,7 +3,6 @@ import SectionTitle from '../SectionTitle.vue';
 import IconCrown from '../SVG/IconCrown.vue';
 import IconMedal from '../SVG/IconMedal.vue';
 import IconStar from '../SVG/IconStar.vue';
-
 </script>
 
 <template>
