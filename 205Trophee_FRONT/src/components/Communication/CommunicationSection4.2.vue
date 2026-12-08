@@ -30,11 +30,8 @@ import SectionTitle from '../SectionTitle.vue';
 
 img {
 	max-height: 40vh;
+	max-width: 90vw;
 	border-radius: 1em;
-}
-
-h2 {
-	text-align: left;
 }
 
 @media (max-width: 1300px) {
@@ -42,11 +39,6 @@ h2 {
 		flex-wrap: wrap;
 		justify-content: center;
 		flex-direction: column-reverse;
-	}
-
-	h2,
-	h4 {
-		text-align: center;
 	}
 }
 </style>

@@ -79,7 +79,7 @@ const selectDot = (id) => {
 
 			<div class="infos-container">
 				<div v-for="info in carInfos">
-					<component :is="info.icon" :size="30" />
+					<component :is="info.icon" :size="30" fill="var(--color-text)" />
 					<div>
 						<h4>{{ info.title }}</h4>
 						<div>{{ info.info }}</div>
@@ -112,8 +112,8 @@ const selectDot = (id) => {
 	-webkit-box-shadow: 0px 0px 15px -5px #000000;
 	box-shadow: 0px 0px 15px -5px #000000;
 	border-radius: 7px;
-	color: black;
-	background-color: white;
+	color: var(--color-text);
+	background-color: var(--color-text-inverted);
 }
 
 .infos-container>div {

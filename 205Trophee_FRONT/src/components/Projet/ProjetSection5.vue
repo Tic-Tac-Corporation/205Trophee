@@ -48,7 +48,7 @@ const phriseItems = [
 </script>
 
 <template>
-	<div class="new-section-default-container text-padding">*
+	<div class="new-section-default-container text-padding">
 		<section>
 			<section-title h2="De l'atelier aux pistes marocaines" />
 
