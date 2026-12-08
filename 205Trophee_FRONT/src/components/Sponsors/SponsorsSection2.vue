@@ -1,8 +1,7 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconEuro from '../SVG/IconEuro.vue';
-import IconSpeaker from '../SVG/IconSpeaker.vue';
 import IconTool from '../SVG/IconTool.vue';
-import IconTruck from '../SVG/IconTruck.vue';
 
 const items = [
 	{
@@ -19,22 +18,24 @@ const items = [
 </script>
 
 <template>
-	<div class="accompagnement-container text-padding">
-		<h2>Plusieurs façons <span class="text-orange">de nous accompagner</span></h2>
-		<br>
-		<div class="items-container">
-			<div class="item" v-for="(item, index) in items" :key="index">
-				<div class="icon">
-					<component :is="item.icon" :size="50" fill="var(--color-text)" />
+	<div class="new-section-default-container text-padding">
+		<section>
+			<sectionTitle h2="Plusieurs façons de nous accompagner" :centered="true" />
+			<br>
+			<div class="items-container">
+				<div class="item" v-for="(item, index) in items" :key="index">
+					<div class="icon">
+						<component :is="item.icon" :size="50" fill="var(--color-text)" />
+					</div>
+					<h4>{{ item.title }}</h4>
+					<p>{{ item.text }}</p>
 				</div>
-				<h4>{{ item.title }}</h4>
-				<p>{{ item.text }}</p>
 			</div>
-		</div>
-		<br>
-		<div class="center">
-			<i>Les membres du projet réalisent eux-mêmes la préparation de la voiture.</i>
-		</div>
+			<br>
+			<div class="center">
+				<i>Les membres du projet réalisent eux-mêmes la préparation de la voiture.</i>
+			</div>
+		</section>
 	</div>
 </template>
 

@@ -1,4 +1,5 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconCamera from '../SVG/IconCamera.vue';
 import IconDatabase from '../SVG/IconDatabase.vue';
 import IconSatellite from '../SVG/IconSatellite.vue';
@@ -9,12 +10,10 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 </script>
 
 <template>
-	<div class="section-default-container section3-main-container text-padding">
-		<div>
-
+	<div class="new-section-default-container section3-main-container text-padding">
+		<section>
 			<div class="title-container">
-				<h4 class="center text-orange">Le flux vidéo</h4>
-				<h2>De la caméra jusqu'au direct</h2>
+				<SectionTitle h4="Le flux vidéo" h2="De la caméra jusqu'au direct" />
 				<p>
 					Le flux vidéo suit une chaîne complète, depuis les deux caméras installées dans la voiture jusqu'à
 					sa
@@ -75,7 +74,7 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 					<p>Diffusion en direct</p>
 				</div>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 

@@ -3,8 +3,8 @@
 
 <template>
 	<header>
-		<div class="header-background">
-			<div class="header-title">
+		<div class="new-section-default-container text-padding header-background">
+			<section class="header-title">
 				<div class="russo-one">
 					une 205,
 					<br>
@@ -12,7 +12,7 @@
 					<br>
 					à continuer
 				</div>
-			</div>
+			</section>
 
 		</div>
 	</header>
@@ -21,7 +21,7 @@
 <style scoped>
 header {
 	overflow: hidden;
-	max-height: 700px;
+	max-height: 500px;
 }
 
 header .header-background {
@@ -29,20 +29,17 @@ header .header-background {
 	background-repeat: no-repeat;
 	background-size: cover;
 	background-position: center;
-	height: 700px;
+	height: 500px;
 
 	display: flex;
-	justify-content: flex-start;
 	align-items: center;
 }
 
 header .header-title {
-	max-width: 100vw;
 	text-transform: uppercase;
 	font-size: 5em;
 	font-weight: bold;
 	color: white;
-	margin-left: 2em;
 	text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 	line-height: 1.2em;
 }

@@ -1,21 +1,20 @@
 <script setup>
-import CarPreparation from '@/components/Car/CarPreparation.vue';
-import ProjetCompetences from '@/components/Projet/ProjetCompetences.vue';
 import ProjetHeader from '@/components/Projet/ProjetHeader.vue';
-import ProjetInfos from '@/components/Projet/ProjetInfos.vue';
-import ProjetObjectif from '@/components/Projet/ProjetObjectif.vue';
-import ProjetPlanning from '@/components/Projet/ProjetPlanning.vue';
-import ProjetTransmission from '@/components/Projet/ProjetTransmission.vue';
+import ProjetSection1 from '@/components/Projet/ProjetSection1.vue';
+import ProjetSection2 from '@/components/Projet/ProjetSection2.vue';
+import ProjetSection3 from '@/components/Projet/ProjetSection3.vue';
+import ProjetSection4 from '@/components/Projet/ProjetSection4.vue';
+import ProjetSection5 from '@/components/Projet/ProjetSection5.vue';
 </script>
 
 <template>
 	<main class="MainView">
 		<ProjetHeader />
-		<ProjetInfos />
-		<ProjetObjectif />
-		<ProjetTransmission />
-		<ProjetCompetences />
-		<ProjetPlanning />
+		<ProjetSection1 />
+		<ProjetSection2 />
+		<ProjetSection3 />
+		<ProjetSection4 />
+		<ProjetSection5 />
 	</main>
 </template>
 

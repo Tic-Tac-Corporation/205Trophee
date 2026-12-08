@@ -3,8 +3,8 @@
 
 <template>
 	<header>
-		<div class="header-background">
-			<div class="header-title">
+		<div class="new-section-default-container text-padding header-background">
+			<section class="header-title">
 				<div class="russo-one">
 					Des pistes <br>
 					aux <span>Écrans</span>
@@ -15,10 +15,8 @@
 					du raid, conserver les communications et partager l'aventure <br>
 					depuis les pistes marocaines.
 				</div>
-			</div>
-
+			</section>
 		</div>
-
 	</header>
 </template>
 
@@ -34,21 +32,16 @@ header .header-background {
 	background-size: cover;
 	background-position: center;
 	height: 700px;
-
 	display: flex;
-
-	justify-content: flex-start;
 	align-items: center;
 }
 
 header .header-title {
-	max-width: 100vw;
 	text-transform: uppercase;
 	font-size: 5em;
 	font-weight: bold;
 	line-height: 1.2em;
 	color: white;
-	margin-left: 2em;
 	text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
 

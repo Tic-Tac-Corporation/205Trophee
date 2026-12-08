@@ -8,11 +8,11 @@
 .logo-container {
 	position: relative;
 	width: 150px;
-	height: 30px;
+	height: 20px;
 }
 
 img {
-	height: 100px;
+	height: 90px;
 	position: absolute;
 	top: 50%;
 	left: 50%;

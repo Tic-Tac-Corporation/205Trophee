@@ -1,13 +1,17 @@
+<script setup lang="ts">
+import SectionTitle from '../SectionTitle.vue';
+
+</script>
+
 <script setup>
 </script>
 
 <template>
-	<div class="section-default-container text-padding">
-		<div class="communication-container">
+	<div class="new-section-default-container text-padding">
+		<section class="communication-container">
 			<img src="@/assets/com_section4.1.jpg" alt="Dispositif de communication embarqué" />
 			<div>
-				<h4 class="text-orange">Le poste de diffusion embarqué</h4>
-				<h2>Tout contrôler depuis la voiture</h2>
+				<SectionTitle h4="Le poste de diffusion embarqué" h2="Tout contrôler depuis la voiture" />
 				<p>
 					Installée devant la place passager, la tablette constitue le point de contrôle du système.
 					Elle permet de consulter les deux caméras, de vérifier l'enregistrement local et de suivre l'état de
@@ -18,12 +22,12 @@
 					préserver les séquences réalisées sur le terrain.
 				</p>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
 <style scoped>
-.section-default-container {
+.new-section-default-container {
 	background-color: #141414;
 	background-image: url(@/assets/topographie.png);
 	color: white;
@@ -33,7 +37,6 @@
 	display: flex;
 	gap: 2em;
 	align-items: center;
-	max-width: 1250px;
 }
 
 img {
@@ -48,6 +51,7 @@ h2 {
 @media (max-width: 1300px) {
 	.communication-container {
 		flex-wrap: wrap;
+		flex-direction: column-reverse;
 		justify-content: center;
 	}
 

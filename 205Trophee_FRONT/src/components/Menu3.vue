@@ -3,6 +3,10 @@ import { RouterLink } from 'vue-router';
 import IconMenu from './icons/IconMenu.vue';
 import { ref } from 'vue';
 import IconLogo from './icons/IconLogo.vue';
+import IconTwitch from './SVG/IconTwitch.vue';
+import IconYoutube from './SVG/IconYoutube.vue';
+import IconInstagram from './SVG/IconInstagram.vue';
+import FollowItem from './FollowItem.vue';
 
 const menuIsTriggered = ref(false);
 
@@ -19,8 +23,8 @@ const closeMenu = () => {
 </script>
 
 <template>
-	<header class="menu-main-container">
-		<div class="menu-container" :class="{ active: menuIsTriggered }">
+	<header class="menu-main-container new-section-default-container">
+		<section class="menu-container" :class="{ active: menuIsTriggered }">
 			<div class="wrapping-purpose">
 				<div class="menu-logo-container">
 					<RouterLink to="/">
@@ -38,7 +42,14 @@ const closeMenu = () => {
 				<RouterLink @click="closeMenu" to="/sponsors">Sponsors</RouterLink>
 				<RouterLink @click="closeMenu" to="/shop">La boutique</RouterLink>
 			</div>
-		</div>
+
+			<div class="follow-content">
+				<div>Suivez-nous</div>
+				<FollowItem title="Twitch" :size="20" />
+				<FollowItem title="Youtube" :size="20" />
+				<FollowItem title="Instagram" :size="20" />
+			</div>
+		</section>
 	</header>
 </template>
 
@@ -51,27 +62,34 @@ header * {
 .menu-main-container {
 	display: flex;
 	justify-content: center;
+	align-items: stretch;
 	font-family: 'russo-one';
-	font-size: 18px;
+	font-size: 15px;
 	width: 100%;
 	z-index: 10;
 	position: fixed;
-	top: 0.3em;
+	top: 0.5em;
 }
 
-.menu-container {
+.menu-logo-container,
+.menu-container,
+.follow-content {
 	width: 100%;
-	max-width: 1750px;
 	display: flex;
-	justify-content: center;
+	justify-content: space-between;
 	align-items: center;
 	position: relative;
 	margin-left: 1em;
 	margin-right: 1em;
 }
 
+.menu-logo-container,
+.follow-content {
+	width: 200px;
+}
+
 .menu-content,
-.menu-logo-container {
+.follow-content {
 	width: fit-content;
 	background-color: var(--color-text-inverted);
 	padding: 0.3em 1.2em;
@@ -82,23 +100,13 @@ header * {
 	box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
 }
 
-.menu-logo-container {
-	display: flex;
-	align-items: center;
-	padding: 0.3em 0em;
-
-	position: absolute;
-	left: 0;
-	top: 0;
-}
-
 a {
 	color: var(--color-text) !important;
 	border: none !important;
 }
 
 .menu-content a.router-link-exact-active {
-    color: var(--color-orange) !important;
+	color: var(--color-orange) !important;
 }
 
 .menu-icon {
@@ -119,8 +127,8 @@ a {
 	}
 
 	.menu-container {
-	background-color: var(--color-text-inverted);
-		padding: 0.3em;
+		background-color: var(--color-text-inverted);
+		padding: 0.8em;
 		align-items: flex-start;
 		flex-direction: column;
 		margin: 0em;
@@ -141,11 +149,13 @@ a {
 		padding: 0;
 
 		position: absolute;
-		left: 0;
-		top: 0.2em;
+		left: -0.7em;
+		top: 50%;
+		transform: translateY(-50%);
 	}
 
-	.menu-container:not(.active) .menu-content {
+	.menu-container:not(.active) .menu-content,
+	.follow-content {
 		display: none;
 	}
 

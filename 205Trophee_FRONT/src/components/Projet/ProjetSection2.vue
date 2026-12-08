@@ -1,11 +1,16 @@
+<script setup lang="ts">
+import SectionTitle from '../SectionTitle.vue';
+
+</script>
+
 <script setup>
 </script>
 
 <template>
-	<div class="objectifs-main-container text-margin">
-		<div class="objectifs-container">
+	<div class="new-section-default-container objectifs-main-container text-padding">
+		<section class="objectifs-container">
 			<div>
-				<h2>Le 205 Trophée,<br>Des Terres Froides au Désert Marocain</h2>
+				<SectionTitle h2="Le 205 Trophée, des Terres Froides au Désert Marocain" />
 				<p>
 					Le 205 Trophée n'est pas une course de vitesse, mais une aventure d'orientation et d'endurance à
 					travers les pistes marocaines.
@@ -28,7 +33,7 @@
 			<div class="img-container">
 				<img src="@/assets/205_table_orientation.jpg" alt="">
 			</div>
-		</div>
+		</section>
 
 
 	</div>

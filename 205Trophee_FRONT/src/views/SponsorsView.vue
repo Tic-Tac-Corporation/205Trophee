@@ -1,21 +1,21 @@
 <script setup>
 import ContactFrame from '@/components/Contact/ContactFrame.vue';
 import SponsorForm from '@/components/Contact/SponsorForm.vue';
-import SponsorPlans from '@/components/Sponsors/SponsorPlans.vue';
-import SponsorsAccompagnement from '@/components/Sponsors/SponsorsAccompagnement.vue';
 import SponsorsHeader from '@/components/Sponsors/SponsorsHeader.vue';
-import SponsorsList from '@/components/Sponsors/SponsorsList.vue';
-import SponsorsWhy from '@/components/Sponsors/SponsorsWhy.vue';
+import SponsorsSection1 from '@/components/Sponsors/SponsorsSection1.vue';
+import SponsorsSection2 from '@/components/Sponsors/SponsorsSection2.vue';
+import SponsorsSection3 from '@/components/Sponsors/SponsorsSection3.vue';
+import SponsorsSection4 from '@/components/Sponsors/SponsorsSection4.vue';
 
 </script>
 
 <template>
 	<main class="MainView">
 		<SponsorsHeader />
-		<SponsorsList />
-		<SponsorsAccompagnement />
-		<SponsorsWhy />
-		<SponsorPlans />
+		<SponsorsSection1 />
+		<SponsorsSection2 />
+		<SponsorsSection3 />
+		<SponsorsSection4 />
 		<br>
 		<ContactFrame title="Devenir sponsor" id="form">
 			<SponsorForm />

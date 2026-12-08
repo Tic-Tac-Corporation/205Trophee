@@ -1,4 +1,5 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconFullScreen from '../SVG/IconFullScreen.vue';
 import IconGear from '../SVG/IconGear.vue';
 import IconPlay from '../SVG/IconPlay.vue';
@@ -7,8 +8,8 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 </script>
 
 <template>
-	<div class="section-default-container text-padding">
-		<div class="communication-container">
+	<div class="new-section-default-container text-padding">
+		<section class="communication-container">
 			<div class="frame">
 				<div class="screen">
 					<video src="@/assets/Video/Extraitroulage.mp4" autoplay muted loop playsinline></video>
@@ -27,7 +28,7 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 				</div>
 			</div>
 			<div>
-				<h2>vivre le raid en <span class="text-orange">direct</span></h2>
+				<SectionTitle h2="Vivre le raid en direct" />
 				<p>
 					Les essais du système puis certains moments du raid seront retransmis sur Twitch.
 					La continuité du direct dépendra de la disponibilité de la liaison Starlink et des conditions
@@ -43,7 +44,7 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 					<span>Rejoindre notre chaîne Twitch</span>
 				</a>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
@@ -52,7 +53,6 @@ import IconTwitch from '../SVG/IconTwitch.vue';
 	display: flex;
 	gap: 2em;
 	align-items: center;
-	max-width: 1250px;
 }
 
 h2 {
@@ -141,6 +141,7 @@ a {
 	.communication-container {
 		flex-wrap: wrap;
 		justify-content: center;
+		flex-direction: column-reverse;
 	}
 
 	h2,

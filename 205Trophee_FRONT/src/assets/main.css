@@ -26,7 +26,6 @@ a.no-link {
 }
 
 a {
-	color: white !important;
 	border: none !important;
 }
 
@@ -95,4 +94,22 @@ h2 {
 
 .section-default-container>div {
 	max-width: 1250px;
+}
+
+
+
+
+
+
+
+
+/** NOUVEAUX STYLES **/
+.new-section-default-container {
+	display: flex;
+	justify-content: center;
+}
+
+.new-section-default-container section {
+	max-width: 1500px;
+	width: 100%;
 }

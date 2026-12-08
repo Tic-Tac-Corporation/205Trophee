@@ -1,13 +1,17 @@
+<script setup lang="ts">
+import SectionTitle from '../SectionTitle.vue';
+
+</script>
+
 <script setup>
 </script>
 
 <template>
-	<div class="section-default-container text-padding">
-		<div class="communication-container">
+	<div class="new-section-default-container text-padding">
+		<section class="communication-container">
 			<img src="@/assets/com_section4.2.png" alt="Dispositif de communication embarqué" />
 			<div>
-				<h4 class="text-orange">Téléphonie embarquée</h4>
-				<h2>Garder le contact hors réseau</h2>
+				<SectionTitle h4="Téléphonie embarquée" h2="Garder le contact hors réseau" />
 				<p>
 					La Peugeot disposera également d'un téléphone analogique embarqué. Une passerelle AudioCodes
 					installée dans le véhicule raccordera le poste analogique au trunk SIP transporté par la connection
@@ -17,7 +21,7 @@
 					de portée des réseaux cellulaires traditionnels.
 				</p>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
@@ -26,7 +30,6 @@
 	display: flex;
 	gap: 2em;
 	align-items: center;
-	max-width: 1250px;
 }
 
 img {
@@ -42,6 +45,7 @@ h2 {
 	.communication-container {
 		flex-wrap: wrap;
 		justify-content: center;
+		flex-direction: column-reverse;
 	}
 
 	h2,

@@ -7,8 +7,8 @@ import dossier from '@/assets/Dossier-final-v2.pdf';
 
 <template>
 	<header>
-		<div class="header-background">
-			<div class="header-title">
+		<div class="new-section-default-container text-padding header-background">
+			<section class="header-title">
 				<div class="russo-one">
 					Construisons
 					<br>
@@ -30,7 +30,7 @@ import dossier from '@/assets/Dossier-final-v2.pdf';
 						<div>Télécharger le dossier</div>
 					</a>
 				</div>
-			</div>
+			</section>
 
 		</div>
 	</header>
@@ -39,7 +39,7 @@ import dossier from '@/assets/Dossier-final-v2.pdf';
 <style scoped>
 header {
 	overflow: hidden;
-	max-height: 700px;
+	max-height: 600px;
 }
 
 header .header-background {
@@ -48,20 +48,17 @@ header .header-background {
 	background-repeat: no-repeat;
 	background-size: cover;
 	background-position: center;
-	height: 700px;
+	height: 600px;
 
 	display: flex;
-	justify-content: flex-start;
 	align-items: center;
 }
 
 header .header-title {
-	max-width: 100vw;
 	text-transform: uppercase;
 	font-size: 5em;
 	font-weight: bold;
 	color: white;
-	margin-left: 1.5em;
 	text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 	line-height: 1.2em;
 }
@@ -82,7 +79,7 @@ header .header-title span {
 	header .header-title {
 		padding: 0.2em;
 		margin-left: 0em;
-		font-size: 2.2em;
+		font-size: 2em;
 	}
 }
 

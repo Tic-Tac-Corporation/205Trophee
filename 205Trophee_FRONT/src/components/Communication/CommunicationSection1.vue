@@ -1,12 +1,15 @@
+<script setup lang="ts">
+import SectionTitle from '../SectionTitle.vue';
+</script>
+
 <script setup>
 </script>
 
 <template>
-	<div class="section-default-container text-padding">
-		<div class="communication-container">
+	<div class="new-section-default-container text-padding">
+		<section class="communication-container">
 			<div>
-				<h4 class="text-orange">Notre approche</h4>
-				<h2>Partager l'aventure autrement</h2>
+				<SectionTitle h4="Notre approche" h2="Partager l'aventure autrement" />
 				<p>
 					Sur les pistes marocaines, les moyens de communication traditionnels ne sont pas toujours
 					disponibles. Nous développons donc notre propre installation embarquée afin de filmer l'aventure,
@@ -19,7 +22,7 @@
 				</p>
 			</div>
 			<img src="@/assets/carrousel/IMG_4153.jpeg" alt="Dispositif de communication embarqué" />
-		</div>
+		</section>
 	</div>
 </template>
 

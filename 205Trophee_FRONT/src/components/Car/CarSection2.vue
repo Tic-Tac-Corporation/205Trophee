@@ -1,6 +1,7 @@
 <script setup>
 import PhotoCarrousel from '../Carrousel/PhotoCarrousel.vue';
 import photoCarrouselList from '@/utils/photoCarrousel.js';
+import SectionTitle from '../SectionTitle.vue';
 
 const photoModules = import.meta.glob('/src/assets/carrousel/*.{jpg,jpeg,png,webp}', {
     eager: true,
@@ -20,9 +21,11 @@ const photos = photoCarrouselList.map((filename, index) => {
 </script>
 
 <template>
-	<div class="main-container text-padding">
-		<h2>La préparation <span class="text-orange">en images</span></h2>
-		<PhotoCarrousel :images="photos" :gap="16" />
+	<div class="new-section-default-container text-padding">
+		<section>
+			<SectionTitle h2="La préparation en images" />
+			<PhotoCarrousel :images="photos" :gap="16" />
+		</section>
 	</div>
 </template>
 
