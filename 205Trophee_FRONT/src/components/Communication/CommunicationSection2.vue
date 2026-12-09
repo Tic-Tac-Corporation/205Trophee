@@ -1,17 +1,15 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconCamera from '../SVG/IconCamera.vue';
 import IconDatabase from '../SVG/IconDatabase.vue';
 import IconSatellite from '../SVG/IconSatellite.vue';
 import IconTabletAndPhone from '../SVG/IconTabletAndPhone.vue';
-
 </script>
 
 <template>
-	<div class="section-default-container section2-main-container text-padding">
-		<div>
-
-			<h4 class="center text-orange">Le système en quatre étapes</h4>
-			<h2>Du terrain jusqu'à vous</h2>
+	<div class="new-section-default-container section2-main-container text-padding">
+		<section>
+			<SectionTitle h4="Le système en quatre étapes" h2="Du terrain jusqu'à vous" />
 			<br>
 			<div class="section2-container">
 				<div class="card">
@@ -73,7 +71,7 @@ import IconTabletAndPhone from '../SVG/IconTabletAndPhone.vue';
 					</p>
 				</div>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 

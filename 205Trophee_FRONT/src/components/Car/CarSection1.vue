@@ -8,6 +8,7 @@ import IconEngine from '../SVG/IconEngine.vue';
 import IconTarget from '../SVG/IconTarget.vue';
 import CarDot from './CarDot.vue';
 import carDots from '@/utils/carDots.js';
+import SectionTitle from '../SectionTitle.vue';
 
 const carInfos = [
 	{
@@ -56,35 +57,36 @@ const selectDot = (id) => {
 </script>
 
 <template>
-	<div class="main-container text-padding">
-		<div class="text-container">
-			<h2>
-				Une préparation pensée pour le RAID
-			</h2>
-			<p>
-				Notre objectif n'est pas de transformer cette Peugeot 205 en véhicule
-				de compétition, mais de la préparer pour affronter le 205 Trophée dans
-				les meilleurs conditions. Chaque modification répond à un besoin
-				concret : fiabilité, sécurité, autonomie ou confort, tout en conservant
-				une mécanisme simple et réparable.
-			</p>
-		</div>
+	<div class="new-section-default-container text-padding">
+		<section class="main-container">
+			<div class="text-container">
+				<SectionTitle h2="Une préparation pensée pour le RAID" />
+				<p>
+					Notre objectif n'est pas de transformer cette Peugeot 205 en véhicule
+					de compétition, mais de la préparer pour affronter le 205 Trophée dans
+					les meilleurs conditions. Chaque modification répond à un besoin
+					concret : fiabilité, sécurité, autonomie ou confort, tout en conservant
+					une mécanisme simple et réparable.
+				</p>
+			</div>
 
-		<div class="image-container">
-			<img src="@/assets/205_profil.png" alt="Peugeot 205 Gris Zénith" />
+			<div class="image-container">
+				<img src="@/assets/205_profil.png" alt="Peugeot 205 Gris Zénith" />
 
-			<CarDot v-for="dot in carDots" :title="dot.title" :description="dot.description" :x="dot.x" :y="dot.y" :selected="selectedDotID === dot.id" @click="selectDot(dot.id)" />
-		</div>
+				<CarDot v-for="dot in carDots" :title="dot.title" :description="dot.description" :x="dot.x" :y="dot.y"
+					:selected="selectedDotID === dot.id" @click="selectDot(dot.id)" />
+			</div>
 
-		<div class="infos-container">
-			<div v-for="info in carInfos">
-				<component :is="info.icon" :size="30" />
-				<div>
-					<h4>{{ info.title }}</h4>
-					<div>{{ info.info }}</div>
+			<div class="infos-container">
+				<div v-for="info in carInfos">
+					<component :is="info.icon" :size="30" fill="var(--color-text)" />
+					<div>
+						<h4>{{ info.title }}</h4>
+						<div>{{ info.info }}</div>
+					</div>
 				</div>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
@@ -110,8 +112,8 @@ const selectDot = (id) => {
 	-webkit-box-shadow: 0px 0px 15px -5px #000000;
 	box-shadow: 0px 0px 15px -5px #000000;
 	border-radius: 7px;
-	color: black;
-	background-color: white;
+	color: var(--color-text);
+	background-color: var(--color-text-inverted);
 }
 
 .infos-container>div {

@@ -35,7 +35,7 @@ const name = ref("");
 	padding: 1em;
 	background-color: var(--color-background);
 	width: 50vw;
-	max-width: 90vw;
+	max-width: 1500px;
 }
 
 h1 {

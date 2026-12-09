@@ -41,7 +41,7 @@ const submitForm = async () => {
 	successMessage.value = ''
 	errorMessage.value = ''
 
-	if(!checkDatas()) return errorMessage.value = "Veuillez compléter tous les champs du formulaire.";
+	if (!checkDatas()) return errorMessage.value = "Veuillez compléter tous les champs du formulaire.";
 
 	try {
 		const response = await fetch(API_URL, {
@@ -51,7 +51,7 @@ const submitForm = async () => {
 			},
 			body: JSON.stringify({
 				type: 'contact',
-				name: form.value.firstname+" "+form.value.lastname,
+				name: form.value.firstname + " " + form.value.lastname,
 				email: form.value.email,
 				subject: form.value.subject,
 				message: form.value.message

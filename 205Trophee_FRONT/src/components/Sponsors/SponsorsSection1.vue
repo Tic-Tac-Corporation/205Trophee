@@ -1,34 +1,38 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconHandshake from '../SVG/IconHandshake.vue';
-
 </script>
 
 <template>
-	<div class="list-main-container text-padding">
-		<h2>Les <span class="text-orange">premiers partenaires</span> <br>de l'aventure</h2>
-		<div class="orange">Et si la première collaboration était la vôtre ?</div>
+	<div class="new-section-default-container text-padding">
+		<section>
+			<SectionTitle h2="Les premiers partenaires de l'aventure"
+				h4="Et si la première collaboration était la vôtre ?"
+				:centered="true" />
 
-		<div class="list-container">
-			<div class="logo-icon-container">
-				<IconHandshake :size="120" fill="var(--color-text)" />
+			<div class="list-main-container">
+				<div class="list-container">
+					<div class="logo-icon-container">
+						<IconHandshake :size="120" fill="var(--color-text)" />
+					</div>
+					<div class="sponsors-logo-container">
+						<div class="empty"></div>
+						<div class="empty"></div>
+						<div class="empty"></div>
+						<div class="empty"></div>
+						<div class="empty"></div>
+						<div class="empty"></div>
+					</div>
+				</div>
 			</div>
-			<div class="sponsors-logo-container">
-				<div class="empty"></div>
-				<div class="empty"></div>
-				<div class="empty"></div>
-				<div class="empty"></div>
-				<div class="empty"></div>
-				<div class="empty"></div>
-			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
 <style scoped>
 .list-main-container {
 	display: flex;
-	flex-direction: column;
-	align-items: center;
+	justify-content: center;
 }
 
 .title-container {
@@ -84,11 +88,6 @@ div.orange {
 }
 
 @media (max-width: 1024px) {
-	.list-main-container {
-		flex-direction: column;
-		gap: 3em;
-	}
-
 	.list-container {
 		width: 100%;
 	}

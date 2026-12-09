@@ -1,8 +1,12 @@
+<script setup>
+import SectionTitle from '../SectionTitle.vue';
+</script>
+
 <template>
-	<div class="competences-container text-padding">
-		<div class="text-container">
+	<div class="new-section-default-container text-padding">
+		<section class="text-container">
 			<div>
-				<h2>Deux amis, une même passion</h2>
+				<SectionTitle h2="Deux amis, une même passion" />
 				<p>
 					Amis depuis de nombreuses années, nous avons toujours partagé le goût des projets techniques, des
 					voyages et des sports mécaniques.
@@ -19,15 +23,11 @@
 			<div class="image-container">
 				<img src="@/assets/friends.jpg" alt="">
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
 <style scoped>
-.competences-container {
-	border-bottom: 1px solid rgba(111, 88, 70, 0.3);
-}
-
 .text-container {
 	display: flex;
 	gap: 2em;

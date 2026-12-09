@@ -1,15 +1,13 @@
 <script setup>
 import { RouterView } from 'vue-router'
-import Menu from './components/Menu.vue';
 import Footer from './components/Footer.vue';
 import KonamiCode from './components/KonamiCode.vue';
-import Menu2 from './components/Menu2.vue';
+import Menu from './components/Menu.vue';
 </script>
 
 <template>
 	<KonamiCode />
-	<!-- <Menu /> -->
-	<Menu2 />
+	<Menu />
 	<RouterView />
 	<Footer />
 </template>

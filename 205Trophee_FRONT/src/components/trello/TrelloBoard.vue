@@ -5,6 +5,7 @@ import { computed, onMounted, onBeforeUnmount } from 'vue';
 
 import { useTrello } from '@/utils/useTrello';
 import TrelloList from './TrelloList.vue';
+import SectionTitle from '../SectionTitle.vue';
 
 const props = defineProps({
 	boardId: {
@@ -65,13 +66,13 @@ onBeforeUnmount(cancelRequest);
 </script>
 
 <template>
-	<div class="trello-container text-padding">
-		<div class="trello-board">
+	<div class="new-section-default-container trello-container text-padding">
+		<section class="trello-board">
 
 			<!-- En-tête -->
 			<header class="board-toolbar">
 				<div>
-					<h1>{{ board?.name || 'Tableau Trello' }}</h1>
+					<SectionTitle :h2="board?.name || 'Tableau Trello'" />
 
 					<p v-if="board">
 						{{ activeLists.length }} colonnes
@@ -110,7 +111,7 @@ onBeforeUnmount(cancelRequest);
 				{{ error }}
 			</p>
 
-		</div>
+		</section>
 	</div>
 </template>
 

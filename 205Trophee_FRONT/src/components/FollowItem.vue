@@ -10,33 +10,38 @@ const props = defineProps({
 		type: String,
 		required: true
 	},
+	size: {
+		type: Number,
+		required: false,
+		default: 25
+	},
 });
 </script>
 
 <template>
 	<div v-if="title == 'Instagram'" :title="title">
-		<a href="https://205dtf.fr/instagram">
-			<IconInstagram :size="25" />
+		<a href="https://205dtf.fr/instagram" target="_blank">
+			<IconInstagram :size="size" />
 		</a>
 	</div>
 	<div v-else-if="title == 'Trello'" :title="title">
-		<a href="https://205dtf.fr/avancement">
-			<IconTrello :size="25" />
+		<a href="https://205dtf.fr/avancement" target="_blank">
+			<IconTrello :size="size" />
 		</a>
 	</div>
 	<div v-else-if="title == 'Twitch'" :title="title">
 		<a href="https://205dtf.fr/twitch" target="_blank">
-			<IconTwitch :size="30" />
+			<IconTwitch :size="size" />
 		</a>
 	</div>
 	<div v-else-if="title == 'Facebook'" :title="title">
 		<a href="https://205dtf.fr/facebook" target="_blank">
-			<IconFacebook :size="30" />
+			<IconFacebook :size="size" />
 		</a>
 	</div>
 	<div v-else-if="title == 'Youtube'" :title="title">
 		<a href="https://205dtf.fr/youtube" target="_blank">
-			<IconYoutube :size="30" />
+			<IconYoutube :size="size" />
 		</a>
 	</div>
 </template>
@@ -44,5 +49,9 @@ const props = defineProps({
 <style scoped>
 div {
 	cursor: pointer;
+}
+
+a {
+	display: flex;
 }
 </style>

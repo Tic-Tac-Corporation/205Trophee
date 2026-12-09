@@ -6,38 +6,42 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 </script>
 
 <template>
-	<div class="projet-infos text-margin">
-		<div class="info">
-			<IconGroup :size="60" fill="var(--color-text)" />
-			<div>
-				<div class="number">2</div>
-				<div>Membres D'équipage</div>
-			</div>
-		</div>
+	<div class="new-section-default-container">
+		<section>
+			<div class="projet-infos text-margin">
+				<div class="info">
+					<IconGroup :size="60" fill="var(--color-text)" />
+					<div>
+						<div class="number">2</div>
+						<div>Membres D'équipage</div>
+					</div>
+				</div>
 
-		<div class="info">
-			<IconCar :size="60" fill="var(--color-text)" />
-			<div>
-				<div class="number">1</div>
-				<div>Peugeot 205</div>
-			</div>
-		</div>
+				<div class="info">
+					<IconCar :size="60" fill="var(--color-text)" />
+					<div>
+						<div class="number">1</div>
+						<div>Peugeot 205</div>
+					</div>
+				</div>
 
-		<div class="info">
-			<IconEuro :size="60" fill="var(--color-text)" />
-			<div>
-				<div class="number">13 000 €</div>
-				<div>Budget Prévisionnel</div>
-			</div>
-		</div>
+				<div class="info">
+					<IconEuro :size="60" fill="var(--color-text)" />
+					<div>
+						<div class="number">13 000 €</div>
+						<div>Budget Prévisionnel</div>
+					</div>
+				</div>
 
-		<div class="info">
-			<IconHandshake :size="60" fill="var(--color-text)" />
-			<div>
-				<div class="number">1</div>
-				<div>mission humanitaire</div>
+				<div class="info">
+					<IconHandshake :size="60" fill="var(--color-text)" />
+					<div>
+						<div class="number">1</div>
+						<div>mission humanitaire</div>
+					</div>
+				</div>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 
@@ -71,7 +75,7 @@ import IconHandshake from '../SVG/IconHandshake.vue';
 	text-align: center;
 }
 
-.info .number ~ div {
+.info .number~div {
 	position: relative;
 	top: -0.7em;
 	font-size: small;

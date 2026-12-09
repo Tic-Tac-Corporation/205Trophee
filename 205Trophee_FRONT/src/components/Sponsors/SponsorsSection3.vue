@@ -1,4 +1,5 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconEye from '../SVG/IconEye.vue';
 import IconGpsMarker from '../SVG/IconGpsMarker.vue';
 import IconStar from '../SVG/IconStar.vue';
@@ -33,18 +34,20 @@ const items = [
 </script>
 
 <template>
-	<div class="soutien-container text-padding">
-		<h2>Pourquoi <span class="text-orange">nous rejoindre ?</span></h2>
-		<br>
-		<div class="items-container">
-			<div class="item" v-for="(item, index) in items" :key="index">
-				<div class="icon">
-					<component :is="item.icon" :size="50" :fill="item.color" />
+	<div class="new-section-default-container text-padding">
+		<section>
+			<sectionTitle h2="Pourquoi nous rejoindre ?" :centered="true" />
+			<br>
+			<div class="items-container">
+				<div class="item" v-for="(item, index) in items" :key="index">
+					<div class="icon">
+						<component :is="item.icon" :size="50" :fill="item.color" />
+					</div>
+					<h4>{{ item.title }}</h4>
+					<p>{{ item.text }}</p>
 				</div>
-				<h4>{{ item.title }}</h4>
-				<p>{{ item.text }}</p>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 

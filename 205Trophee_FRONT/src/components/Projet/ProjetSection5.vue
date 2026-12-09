@@ -1,4 +1,5 @@
 <script setup>
+import SectionTitle from '../SectionTitle.vue';
 import IconCamera from '../SVG/IconCamera.vue';
 import IconCar from '../SVG/IconCar.vue';
 import IconChecklist from '../SVG/IconChecklist.vue';
@@ -47,25 +48,27 @@ const phriseItems = [
 </script>
 
 <template>
-	<div class="planning-main-container text-padding">
-		<h2>De l'atelier aux pistes marocaines</h2>
+	<div class="new-section-default-container text-padding">
+		<section>
+			<section-title h2="De l'atelier aux pistes marocaines" />
 
-		<br><br>
+			<br>
 
-		<div class="phrise">
-			<div :class="{ item: true, finished: item.state }" v-for="(item, number) in phriseItems">
-				<div class="number">{{ number + 1 }}</div>
-				<div>
-					<div class="icon">
-						<component :is="item.icon" :size="60" fill="var(--color-text)" />
-					</div>
-					<h4>{{ item.title }}</h4>
-					<div class="description">
-						{{ item.description }}
+			<div class="phrise">
+				<div :class="{ item: true, finished: item.state }" v-for="(item, number) in phriseItems">
+					<div class="number">{{ number + 1 }}</div>
+					<div>
+						<div class="icon">
+							<component :is="item.icon" :size="60" fill="var(--color-text)" />
+						</div>
+						<h4>{{ item.title }}</h4>
+						<div class="description">
+							{{ item.description }}
+						</div>
 					</div>
 				</div>
 			</div>
-		</div>
+		</section>
 	</div>
 </template>
 

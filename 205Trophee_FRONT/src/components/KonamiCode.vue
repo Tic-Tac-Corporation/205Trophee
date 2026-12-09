@@ -6,8 +6,6 @@ const { showEasterEgg } = useKonamiCode();
 
 <template>
 	<div>
-		<!-- Ton contenu habituel -->
-
 		<Transition name="fade">
 			<div v-if="showEasterEgg" class="easter-egg" @click="showEasterEgg = false">
 				<img src="@/assets/easter-egg.jpg" alt="Easter Egg" />

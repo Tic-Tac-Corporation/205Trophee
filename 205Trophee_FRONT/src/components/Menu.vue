@@ -3,6 +3,7 @@ import { RouterLink } from 'vue-router';
 import IconMenu from './icons/IconMenu.vue';
 import { ref } from 'vue';
 import IconLogo from './icons/IconLogo.vue';
+import FollowItem from './FollowItem.vue';
 
 const menuIsTriggered = ref(false);
 
@@ -12,131 +13,154 @@ const triggerMenu = () => {
 
 	return;
 }
+
+const closeMenu = () => {
+	return menuIsTriggered.value = false;
+}
 </script>
 
 <template>
-	<header>
-		<div class="menu-wrapper" :class="{ active: menuIsTriggered }">
-			<IconLogo class="menu-logo" />
-			<IconMenu class="menu-icon" @click="triggerMenu" />
-			<div class="menu-content">
-				<RouterLink to="/">Accueil</RouterLink>
-				<RouterLink to="/project">Le Projet</RouterLink>
-				<RouterLink to="/car">La Préparation</RouterLink>
-				<RouterLink to="/com">Le Système de Diffusion</RouterLink>
-				<RouterLink to="/sponsors">Sponsors</RouterLink>
-				<RouterLink to="/shop">La boutique</RouterLink>
+	<header class="menu-main-container new-section-default-container">
+		<section class="menu-container" :class="{ active: menuIsTriggered }">
+			<div class="wrapping-purpose">
+				<div class="menu-logo-container">
+					<RouterLink to="/">
+						<IconLogo class="menu-logo" />
+					</RouterLink>
+				</div>
+				<IconMenu class="menu-icon" fill="var(--color-text)" @click="triggerMenu" />
 			</div>
-		</div>
+
+			<div class="menu-content">
+				<RouterLink @click="closeMenu" to="/">Accueil</RouterLink>
+				<RouterLink @click="closeMenu" to="/project">Le Projet</RouterLink>
+				<RouterLink @click="closeMenu" to="/car">La Préparation</RouterLink>
+				<RouterLink @click="closeMenu" to="/com">Le Système de Diffusion</RouterLink>
+				<RouterLink @click="closeMenu" to="/sponsors">Sponsors</RouterLink>
+				<RouterLink @click="closeMenu" to="/shop">La boutique</RouterLink>
+			</div>
+
+			<div class="follow-content">
+				<div>Suivez-nous</div>
+				<FollowItem title="Twitch" :size="20" />
+				<FollowItem title="Youtube" :size="20" />
+				<FollowItem title="Instagram" :size="20" />
+			</div>
+		</section>
 	</header>
 </template>
 
 <style scoped>
-header {
-	display: flex;
-	justify-content: center;
-	padding: 1.7em 1.3em;
-	gap: 1.3em;
-	position: fixed;
-	width: calc(100vw - 10em);
-	z-index: 10;
-}
-
 header * {
 	transition: all 0.2s ease-in-out;
 	user-select: none;
 }
 
-header a {
-	color: black;
-	font-family: 'russo-one';
-	font-size: 18px;
-}
-
-header .menu-wrapper {
-	border-radius: 1.2em;
-}
-
-header .menu-content {
+.menu-main-container {
 	display: flex;
-	justify-content: flex-end;
-	gap: 1.7em;
+	justify-content: center;
+	align-items: stretch;
+	font-family: 'russo-one';
+	font-size: 15px;
+	width: 100%;
+	z-index: 10;
+	position: fixed;
+	top: 0.5em;
 }
 
-header .menu-icon {
+.menu-logo-container,
+.menu-container,
+.follow-content {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: relative;
+	margin-left: 1em;
+	margin-right: 1em;
+}
+
+.menu-logo-container,
+.follow-content {
+	width: 200px;
+}
+
+.menu-content,
+.follow-content {
+	width: fit-content;
+	background-color: var(--color-text-inverted);
+	padding: 0.3em 1.2em;
+	display: flex;
+	gap: 1.2em;
+	border-radius: 3em;
+	-webkit-box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
+	box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+a {
+	color: var(--color-text) !important;
+	border: none !important;
+}
+
+.menu-content a.router-link-exact-active {
+	color: var(--color-orange) !important;
+}
+
+.menu-icon {
 	display: none;
 }
 
-
-@media (min-width: 1350px) {
-	header {
-		margin: 0 5em 0 5em;
-	}
-
-	header a {
-		color: black;
-	}
-
-	header .menu-logo {
-		position: absolute;
-		left: 0%;
-	}
-
-	.menu-wrapper {
-		background-color: white;
-		padding: 0.5em 1em;
+@media (max-width: 1210px) {
+	.menu-main-container {
+		top: 0em;
 		-webkit-box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
 		box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
 	}
-}
 
-@media (max-width: 1350px) {
-	header {
-		padding: 0;
-		width: calc(100vw - 1.7em);
-	}
-
-	header .menu-wrapper {
-		margin: 1.7em;
-		padding: 1.7em;
-		width: 100%;
-
-		background-color: rgba(255, 255, 255, 0.4);
-		backdrop-filter: blur(10px);
-
-		display: flex;
-		align-items: flex-end;
-		gap: 2.3em;
-		flex-wrap: wrap;
-	}
-
-	header .menu-logo {
+	.menu-icon {
 		display: block;
-		margin-right: auto;
+		margin-left: auto;
+		margin-right: 2em;
 	}
 
-	header .menu-wrapper:not(.active) .menu-content {
+	.menu-container {
+		background-color: var(--color-text-inverted);
+		padding: 0.8em;
+		align-items: flex-start;
+		flex-direction: column;
+		margin: 0em;
+	}
+
+	.menu-content,
+	.menu-logo-container {
+		box-shadow: none;
+	}
+
+	.wrapping-purpose {
+		width: 100%;
+	}
+
+	.menu-logo-container {
+		display: flex;
+		align-items: center;
+		padding: 0;
+
+		position: absolute;
+		left: -0.7em;
+		top: 50%;
+		transform: translateY(-50%);
+	}
+
+	.menu-container:not(.active) .menu-content,
+	.follow-content {
 		display: none;
 	}
 
-	header .menu-icon {
-		display: block;
-		cursor: pointer;
-	}
-
-	header .menu-wrapper.active .menu-content {
+	.menu-container.active .menu-content {
+		width: 100%;
 		flex-direction: column;
-		align-items: flex-end;
-		gap: 2.3em;
-	}
-
-	header .menu-logo,
-	header .menu-icon {
-		flex: 0 0 auto;
-	}
-
-	header .menu-content {
-		flex: 0 0 100%;
+		align-items: center;
+		gap: 1.2em;
 	}
 }
 </style>
