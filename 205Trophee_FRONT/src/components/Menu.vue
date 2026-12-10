@@ -95,6 +95,7 @@ header * {
 	border-radius: 3em;
 	-webkit-box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
 	box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
+	text-wrap: nowrap;
 }
 
 a {
@@ -110,7 +111,7 @@ a {
 	display: none;
 }
 
-@media (max-width: 1210px) {
+@media (max-width: 1260px) {
 	.menu-main-container {
 		top: 0em;
 		-webkit-box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
