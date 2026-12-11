@@ -1,15 +1,19 @@
 <script setup>
 import ProductCard from '@/components/shop/ProductCard.vue';
 import { getProducts } from '@/utils/productApi';
-import { onBeforeMount, ref } from 'vue';
+import { ref, watch } from 'vue';
+import { useSecretTrigger } from '@/composables/useSecretTrigger';
 
 const ProductsList = ref([]);
 
-// onBeforeMount(() => {
-// 	getProducts().then((products) => {
-// 		ProductsList.value = products;
-// 	});
-// })
+const { isActivated } = useSecretTrigger('prout');
+
+// Le chargement des produits est déclenché uniquement après le mot secret
+watch(isActivated, async (activated) => {
+	if (activated) {
+		ProductsList.value = await getProducts();
+	}
+});
 </script>
 
 <template>
@@ -20,8 +24,12 @@ const ProductsList = ref([]);
 
 		<div class="new-section-default-container">
 			<section class="shop-container text-padding">
-				<template v-for="product in ProductsList" v-if="ProductsList.length > 0">
-					<ProductCard :product="product" />
+				<template v-if="ProductsList.length > 0">
+					<ProductCard
+						v-for="product in ProductsList"
+						:key="product._id"
+						:product="product"
+					/>
 				</template>
 
 				<template v-else>
